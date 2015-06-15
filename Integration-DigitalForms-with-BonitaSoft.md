@@ -52,7 +52,7 @@ The multi language file (can be as many as you like) adds new languages and also
 
 ## The form app (DigitalForms)
 
-### Download link of the app & installation
+### Download of the app & installation
 The iOS App it self can be downloaded from this location.
 
     itms-services://?action=download-manifest&url
@@ -71,6 +71,28 @@ The config.digi has the following content
 where the deviceId is the ID that the DigitalForms app will generate once you enter the settings in the app it self. The user is your repository user, password is the password according to your user and the urlPrefix is the subdomain of your repository domain --> (ftp.digireporting.com)
 
 Once you have setup your parameter in the config.digi you can email your self the file and just click on it in your email on the tablet or your cell phone. The app starts with the new configuration to your form definition repository.
+
+### Settings in the App
+
+#### App icon
+![app icon](images/digitalforms-app-icon.png)
+
+#### Settings, available forms
+![available forms](images/settings-available-forms.png)
+
+#### Language Settings
+![language settings](images/settings-language.png)
+
+#### App ID (required in the config.digi) 
+The id has to be in your config.digi so that you are able to access your form repository
+
+![app id](images/settings-app-id.png)
+
+#### Create new forms in the app
+You will get form instances which you sync to your device and they will be partly filled out.
+But you can also create new forms without syncing to your repository.
+
+![create new forms](images/create-new-form.png)
 
 ## The form definition repository
 
