@@ -3,6 +3,7 @@
 the complete tutorial is coming soon...
 
 ## The form editor
+![DigitalForms Form Editor](images/digitalforms-form-editor.png)
 
 ### Definition file
 
