@@ -36,7 +36,12 @@ You will be asked if you trust the provider during the app installation - just c
 ## Bonita Rest Client
 
 ### Project
+![Project Bonita Rest Client](images/project-bonita-restclient.png)
 
 ### Settings
+![Bonita Rest Client Properties](images/restclient-properties.png)
+
+### Implementation
+![Implementation Bonita Rest Client](images/bonita-restclient-impl.png)
 
 ### The retrieve of the processed forms on the mobile devices
