@@ -6,11 +6,13 @@ the complete tutorial is coming soon...
 ![DigitalForms Form Editor](images/digitalforms-form-editor.png)
 
 ### Definition file
+![Example Definition File](images/example-form-definition-file.png)
 
 ### Instance file
+![Example Instance of Form Definition](images/example-form-instance-file.png)
 
 ### Multi language files
-
+![Example Multi Language File of a Form Definition](images/example-form-translation-file.png)
 
 ## The form app
 
