@@ -30,7 +30,7 @@ any questions on the tutorial - just contact me (Magnus) on my email: mkarlsson@
 The form editor for DigitalForms allows you to create your own forms that are executed inside the DigitalForms app on your mobile device. You can design almost any kind of forms and checklists, that run native and offline on yur devices afterwards.
 The form editor generates three artifacts, a Definition file, an Instance file and a Multi language file that are used by the DigitalForms app.
 
-The form editor is not under public accessible - for this example it is not necessary since we just want to show the integration and not all possibilities with DigitalForms as native mobile form generator.
+The form editor is not public accessible (write us an email if you are interested integrating any other kind of forms) - for this example it is not necessary since we just want to show the integration and not all possibilities with DigitalForms as native mobile form generator.
  
 ![DigitalForms Form Editor](images/digitalforms-form-editor.png)
 
