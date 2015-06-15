@@ -160,14 +160,14 @@ Here is [the project bonita-restclient](https://github.com/OpenSoftwareSolutions
 
 ### Settings
 
-bonitaUrl=your bonita url
-bonitaUser=your user in the bonita process (normally walter.bates)
-bonitaPassword=the password (normally "bpm")
-cloudMandator=you find the name in the header of a form instance (protocolKind="bonita-poc-part3")
-cloudFileSuffix=files with certain suffix that you wan't to retrieve.
-cloudHost=your host name of the repository
-cloudUser=the user name 
-cloudPassword=the password
+* bonitaUrl=your bonita url
+* bonitaUser=your user in the bonita process (normally walter.bates)
+* bonitaPassword=the password (normally "bpm")
+* cloudMandator=you find the name in the header of a form instance (protocolKind="bonita-poc-part3")
+* cloudFileSuffix=files with certain suffix that you wan't to retrieve.
+* cloudHost=your host name of the repository
+* cloudUser=the user name 
+* cloudPassword=the password
 
 ![Bonita Rest Client Properties](images/restclient-properties.png)
 
