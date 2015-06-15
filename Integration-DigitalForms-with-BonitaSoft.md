@@ -25,6 +25,15 @@ The iOS App it self can be downloaded from this location.
 (Paste the link and open the link from inside your iPhone or iPad and the app will be install.
 You will be asked if you trust the provider during the app installation - just click yes.)
 
+### Config.digi
+With the config.digi inside the test resources of the project bonita-connector-digitalforms-impl (src/test/resources/config.digi) you will be able to set the parameters for your repository that you have setup so that DigitalForms can access your files in the repository.
+
+The config.digi has the following content
+
+    <credentials deviceId="E31ABAF9-FEB5-4D88-A9B0-F396568EB794" user="XYXY" password="XXYYY" urlPrefix="ftp" />
+
+where the deviceId is the ID that the DigitalForms app will generate once you enter the settings in the app it self. The user is your repository user, password is the password according to your user and the urlPrefix is the subdomain of your repository domain --> (ftp.digireporting.com)
+
 ## The form definition repository
 
 ### Setup of the form definition repository
