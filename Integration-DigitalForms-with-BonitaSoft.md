@@ -152,12 +152,24 @@ A form definition (actually the instance of the form definition) is added as a d
 ![Add form to workflow](images/add-form-defintion-file-to-workflow-step2.png)
 
 ## Bonita Rest Client
+The Bonita Rest Client is a separate java project that is executed from within eclipse or any other IDE (could even be executed from the command line)
+Here is [the project bonita-restclient](https://github.com/OpenSoftwareSolutions/bonita-restclient).
 
 ### Project
 ![Project Bonita Rest Client](images/project-bonita-restclient.png)
 
 ### Settings
+
+bonitaUrl=your bonita url
+bonitaUser=your user in the bonita process (normally walter.bates)
+bonitaPassword=the password (normally "bpm")
+cloudMandator=you find the name in the header of a form instance (protocolKind="bonita-poc-part3")
+cloudFileSuffix=files with certain suffix that you wan't to retrieve.
+cloudHost=your host name of the repository
+cloudUser=the user name 
+cloudPassword=the password
+
 ![Bonita Rest Client Properties](images/restclient-properties.png)
 
-### Implementation
+### Rest Bonita Client Implementation
 ![Implementation Bonita Rest Client](images/bonita-restclient-impl.png)
