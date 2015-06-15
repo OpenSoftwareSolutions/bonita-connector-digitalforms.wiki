@@ -49,8 +49,31 @@ where the deviceId is the ID that the DigitalForms app will generate once you en
 ![Test Resources](images/test-ressources-digitalforms.png)
 
 ## The Workflow in BonitaSoft
+You can import the DigitalForms-1.0.bos from the test resources in the project bonita-connector-digitalforms-impl.
+With this file (DigitalForms-1.0.bos) everything is setup so that only the repository needs to be setup by your self.
 
-### The connector
+### The DigitalForms Connector
+The DigitalForms connector can be added and modified (repository parameter and parameters passed to the forms on the mobile devices). See picture below:
+![Add Connector](images/add-connector-general-settings.png)
+
+#### Set the parameter for the repository
+These parameters musst be changed by your self.
+
+![repository settings](images/digitalforms-repository-settings.png)
+
+#### Specify the parameter passed to the DigitalForms app on the mobile device
+These parameters musst not be changed by your self, if you use the example inside DigitalForms-1.0.bos.
+ 
+![form definition file](images/form-definition-file.png)
+
+## Add Forms to the Workflow
+A form definition (actually the instance of the form definition) is added as a document to the workflow.
+
+### Set a name to the form definition
+![step1](images/add-form-defintion-file-to-workflow-step1.png)
+
+### Add the form definition to the process
+![Add form to workflow](images/add-form-defintion-file-to-workflow-step2.png)
 
 ## Bonita Rest Client
 
