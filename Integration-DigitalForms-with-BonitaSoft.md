@@ -45,7 +45,7 @@ where the deviceId is the ID that the DigitalForms app will generate once you en
 ### Subdirectory of the form definition repository
 ![Subdirectory of the Repository](images/subdirectory-form-definition-repository.png)
 
-### Test Resources
+## Test Resources
 ![Test Resources](images/test-ressources-digitalforms.png)
 
 ## The Workflow in BonitaSoft
