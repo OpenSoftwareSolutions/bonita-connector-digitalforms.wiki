@@ -14,7 +14,7 @@ the complete tutorial is coming soon...
 ### Multi language files
 ![Example Multi Language File of a Form Definition](images/example-form-translation-file.png)
 
-## The form app
+## The form app (DigitalForms)
 
 ### Download link of the app & installation
 The iOS App it self can be downloaded from this location.
