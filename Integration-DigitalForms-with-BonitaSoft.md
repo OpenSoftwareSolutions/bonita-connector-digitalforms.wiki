@@ -66,6 +66,7 @@ With this file (DigitalForms-1.0.bos) everything is setup so that only the repos
 
 ### The DigitalForms Connector
 The DigitalForms connector can be added and modified (repository parameter and parameters passed to the forms on the mobile devices). See picture below:
+
 ![Add Connector](images/add-connector-general-settings.png)
 
 #### Set the parameter for the repository
