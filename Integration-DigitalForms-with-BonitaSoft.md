@@ -17,8 +17,8 @@ the complete tutorial is coming soon...
 ## The form app
 
 ### Download link of the app & installation
-The iOS App it self can be downloaded from this
-location: itms-services://?action=download-manifest&url=https://dl.dropboxusercontent.com/s/vvz9l0srpv9qonu/DigitalForms.plist
+The iOS App it self can be downloaded from this location: 
+itms-services://?action=download-manifest&url=https://dl.dropboxusercontent.com/s/vvz9l0srpv9qonu/DigitalForms.plist
 
 Just click on the link from inside your iPhone or iPad and the app will be install.
 You will be asked if you trust the provider during the app installation - just click yes.
