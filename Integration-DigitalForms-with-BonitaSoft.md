@@ -3,15 +3,25 @@
 the complete tutorial is coming soon...
 
 ## The form editor
+The form editor for DigitalForms allows you to create your own forms that are executed inside the DigitalForms app on your mobile device. You can design almost any kind of forms and checklists, that run native and offline on yur devices afterwards.
+The form editor generates three artifacts, a Definition file, an Instance file and a Multi language file that are used by the DigitalForms app.
+ 
 ![DigitalForms Form Editor](images/digitalforms-form-editor.png)
 
 ### Definition file
+The definition file describes behaviors and layout.
+ 
 ![Example Definition File](images/example-form-definition-file.png)
 
 ### Instance file
+The instance file just hold attributes that are transported between mobile devices and 3rd-party systems.
+Also added to the workflow instance of BonitaSoft in the example below.
+
 ![Example Instance of Form Definition](images/example-form-instance-file.png)
 
-### Multi language files
+### Multi language file
+The multi language file (can be as many as you like) adds new languages and also manipulates the layout - text etc. can be rendered based on the language used in the form.
+ 
 ![Example Multi Language File of a Form Definition](images/example-form-translation-file.png)
 
 ## The form app (DigitalForms)
@@ -33,6 +43,8 @@ The config.digi has the following content
     <credentials deviceId="E31ABAF9-FEB5-4D88-A9B0-F396568EB794" user="XYXY" password="XXYYY" urlPrefix="ftp" />
 
 where the deviceId is the ID that the DigitalForms app will generate once you enter the settings in the app it self. The user is your repository user, password is the password according to your user and the urlPrefix is the subdomain of your repository domain --> (ftp.digireporting.com)
+
+Once you have setup your parameter in the config.digi you can email your self the file and just click on it in your email on the tablet or your cell phone. The app starts with the new configuration to your form definition repository.
 
 ## The form definition repository
 
