@@ -29,9 +29,14 @@ You will be asked if you trust the provider during the app installation - just c
 
 ### Config file for access to the form definition repository
 
-## The Workflow in BonitSoft
+## The Workflow in BonitaSoft
 
 ### The connector
 
-## The retrieve of the processed forms on the mobile devices
+## Bonita Rest Client
 
+### Project
+
+### Settings
+
+### The retrieve of the processed forms on the mobile devices
