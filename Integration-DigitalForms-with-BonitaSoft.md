@@ -95,14 +95,22 @@ But you can also create new forms without syncing to your repository.
 ![create new forms](images/create-new-form.png)
 
 ## The form definition repository
+The form definition repository is in this example a ftp account that you need to setup.
+The credentials created in your repository must be entered in the DigitalForms Bonita Connector otherwise you wan't be able access the form definition and the form instance that is distributed by the Bonita engine.
 
 ### Setup of the form definition repository
 ![Setup Repository](images/setup-form-repository.png)
 
 ### Root of the form definition repository
+Here is where you put the form definition file. In our case this zip file
+
+    digireport-bonita-poc-part3-v0.zip
+
 ![Root of the Repository](images/root-form-definition-repository.png)
 
 ### Subdirectory of the form definition repository
+The subdirectory will be created by the bonita engine and used by the DigitalForms app.
+
 ![Subdirectory of the Repository](images/subdirectory-form-definition-repository.png)
 
 ## Test Resources
