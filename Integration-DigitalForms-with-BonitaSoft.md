@@ -11,8 +11,8 @@ Generally all test resources are located in the project bonita-connector-digital
 5. Adjust the parameter in config.digi according to your repository settings.
 6. Email your self the config.digi click on it and app starts with new configuration of your repository.
 7. Change the settings in the DigitalForms connector for your repository (inside BonitaSoft) see below.
-8. 
-
+8. Now you are ready to start your Bonita instance with the example.
+9. Use the [Bonita Rest Client](https://github.com/OpenSoftwareSolutions/bonita-restclient) to process the form instances that have been used and synced back to the repository.
 
 any questions on the tutorial - just contact me (Magnus) on my email: mkarlsson@open-software-solutions.ch
 
