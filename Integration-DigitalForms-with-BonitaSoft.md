@@ -114,6 +114,13 @@ The subdirectory will be created by the bonita engine and used by the DigitalFor
 ![Subdirectory of the Repository](images/subdirectory-form-definition-repository.png)
 
 ## Test Resources
+Here is where you find all resources for the example used in DigitalForms-1.0.bos.
+You will even find more form definition files and instances then actually used.
+
+    digireport-bonita-poc-part1-v0.zip and digireport-bonita-poc-part2-v0.zip
+
+aren't used in the example, but can be build in if you wan't to extend the example.
+
 ![Test Resources](images/test-ressources-digitalforms.png)
 
 ## The Workflow in BonitaSoft
@@ -154,5 +161,3 @@ A form definition (actually the instance of the form definition) is added as a d
 
 ### Implementation
 ![Implementation Bonita Rest Client](images/bonita-restclient-impl.png)
-
-### The retrieve of the processed forms on the mobile devices
