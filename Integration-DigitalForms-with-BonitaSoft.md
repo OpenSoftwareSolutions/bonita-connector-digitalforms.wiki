@@ -27,7 +27,17 @@ You will be asked if you trust the provider during the app installation - just c
 
 ## The form definition repository
 
-### Config file for access to the form definition repository
+### Setup of the form definition repository
+![Setup Repository](images/setup-form-repository.png)
+
+### Root of the form definition repository
+![Root of the Repository](images/root-form-definition-repository.png)
+
+### Subdirectory of the form definition repository
+![Subdirectory of the Repository](images/subdirectory-form-definition-repository.png)
+
+### Test Resources
+![Test Resources](images/test-ressources-digitalforms.png)
 
 ## The Workflow in BonitaSoft
 
