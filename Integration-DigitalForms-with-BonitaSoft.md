@@ -29,6 +29,9 @@ The example contains a simple case where attributes on a client can be added bef
 
 any questions on the tutorial - just contact me (Magnus) on my email: mkarlsson@open-software-solutions.ch
 
+## Illustration of the Tech. Landscape in this example
+![bonita-overview](images/bonita-overview.png)
+
 ## The form editor
 The form editor for DigitalForms allows you to create your own forms that are executed inside the DigitalForms app on your mobile device. You can design almost any kind of forms and checklists, that run native and offline on yur devices afterwards.
 The form editor generates three artifacts, a Definition file, an Instance file and a Multi language file that are used by the DigitalForms app.
