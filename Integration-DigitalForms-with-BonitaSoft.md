@@ -3,27 +3,29 @@
 Generally all test resources are located in the project bonita-connector-digitalforms-impl.
 The example contains a simple case where attributes on a client can be added before it is pushed to the mobile device. On the mobile device you are able to change the attributes that hasn't been added in the back office (bonita workflow). At the end when you have filled out the form on your mobile device and synced the form back to the form repository, a sync client will process the synced forms from the form repository. 
 
+...and here a general guide for you and the steps that you need to take to set it all up. More details follow below with illustration and examples.
+
 1. Use the DigitalForms-1.0.bos file for the workflow definition. 
 
 2. Define your own repository (a ftp account). The repository will also be used as storage for the form instances that are synced back after usage on your mobile device (iOS is just supported in this example).
 
-3. In the root of your repository place this zip file
+3. In the root of your repository place this zip file (contains definition file, translation files etc.)
 
 
     digireport-bonita-poc-part3-v0.zip
 
 
-4. Install the DigitalForms app (download link below)
+4. Install the DigitalForms app (download description below)
 
 5. Adjust the parameter in config.digi according to your repository settings.
 
-6. Email your self the config.digi click on it and app starts with new configuration of your repository.
+6. Email your self the config.digi click on it and the app starts with its new configuration of your repository.
 
-7. Change the settings in the DigitalForms connector for your repository (inside BonitaSoft) see below.
+7. Change the settings in the DigitalForms connector for your repository according to your repository credentials.
 
 8. Now you are ready to start your Bonita instance with the example.
 
-9. Use the [Bonita Rest Client](https://github.com/OpenSoftwareSolutions/bonita-restclient) to process the form instances that have been used and synced back to the repository.
+9. Use the [Bonita Rest Client](https://github.com/OpenSoftwareSolutions/bonita-restclient) to process the form instances that have been used and synced back to the repository. There is a property file that needs your input on the repository and where your Bonita instance is located.
 
 any questions on the tutorial - just contact me (Magnus) on my email: mkarlsson@open-software-solutions.ch
 
@@ -43,6 +45,7 @@ The definition file describes behaviors and layout.
 ### Instance file
 The instance file just hold attributes that are transported between mobile devices and 3rd-party systems.
 Also added to the workflow instance of BonitaSoft in the example below.
+An instance file can be distributed like in our case from a backend or it can be created directly on a mobile device and send back to a backend.
 
 ![Example Instance of Form Definition](images/example-form-instance-file.png)
 
@@ -59,8 +62,8 @@ The iOS App it self can be downloaded from this location.
     itms-services://?action=download-manifest&url
     =https://dl.dropboxusercontent.com/s/vvz9l0srpv9qonu/DigitalForms.plist
 
-(Paste the link and open the link from inside your iPhone or iPad and the app will be install.
-You will be asked if you trust the provider during the app installation - just click yes.)
+(Paste the link and open the link from inside your iPhone or iPad and the app will be installed.
+You will be asked if you trust the provider during the app installation - just click yes - there are no advertising in the app and no data is collected about you.)
 
 ### Config.digi
 With the config.digi inside the test resources of the project bonita-connector-digitalforms-impl (src/test/resources/config.digi) you will be able to set the parameters for your repository that you have setup so that DigitalForms can access your files in the repository.
@@ -69,9 +72,9 @@ The config.digi has the following content
 
     <credentials deviceId="E31ABAF9-FEB5-4D88-A9B0-F396568EB794" user="XYXY" password="XXYYY" urlPrefix="ftp" />
 
-where the deviceId is the ID that the DigitalForms app will generate once you enter the settings in the app it self. The user is your repository user, password is the password according to your user and the urlPrefix is the subdomain of your repository domain --> (ftp.digireporting.com)
+the deviceId is the ID that the DigitalForms app will generate once you enter the settings in the app it self. The user is your repository user, password is the password according to your user and the urlPrefix is the subdomain of your repository domain --> (ftp.digireporting.com)
 
-Once you have setup your parameter in the config.digi you can email your self the file and just click on it in your email on the tablet or your cell phone. The app starts with the new configuration to your form definition repository.
+Once you have setup your parameter in the config.digi you can email your self the file and just click on it in your email on the tablet or your cell phone. The app starts with the new configuration based on the form definition in your repository.
 
 ### Settings in the App
 
@@ -153,7 +156,12 @@ A form definition (actually the instance of the form definition) is added as a d
 ![Add form to workflow](images/add-form-defintion-file-to-workflow-step2.png)
 
 ## Bonita Rest Client
-The Bonita Rest Client is a separate java project that is executed from within eclipse or any other IDE (could even be executed from the command line)
+The Bonita Rest Client is a separate java project that is executed from within eclipse or any other IDE (could even be executed from the command line).
+Just start this class (run as a java application):
+
+    org.oss.bonita.client.BonitaClient
+
+
 Here is [the project bonita-restclient](https://github.com/OpenSoftwareSolutions/bonita-restclient).
 
 ### Project
