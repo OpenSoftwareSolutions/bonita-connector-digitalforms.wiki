@@ -29,7 +29,7 @@ The example contains a simple case where attributes on a client can be added bef
 
 any questions on the tutorial - just contact me (Magnus) on my email: mkarlsson@open-software-solutions.ch
 
-## Illustration of the Tech. Landscape in this example
+## Illustration of the Integration Landscape
 ![bonita-overview](images/bonita-overview.png)
 
 ## The form editor
