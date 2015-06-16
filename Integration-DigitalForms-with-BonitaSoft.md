@@ -1,8 +1,9 @@
 # Tutorial
 
 Generally all test resources are located in the project bonita-connector-digitalforms-impl.
+The example contains a simple case where attributes on a client can be added before it is pushed to the mobile device. On the mobile device you are able to change the attributes that hasn't been added in the back office (bonita workflow). At the end when you have filled out the form on your mobile device and synced the form back to the form repository, a sync client will process the synced forms from the form repository. 
 
-1. Use the DigitalForms-1.0.bos file for the workflow definition.
+1. Use the DigitalForms-1.0.bos file for the workflow definition. 
 
 2. Define your own repository (a ftp account). The repository will also be used as storage for the form instances that are synced back after usage on your mobile device (iOS is just supported in this example).
 
