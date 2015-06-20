@@ -1,13 +1,24 @@
 # Tutorial
 
+## General Informations 
 Generally all test resources are located in the project bonita-connector-digitalforms-impl.
-The example contains a simple case where attributes on a client can be added before it is pushed to the mobile device. On the mobile device you are able to change the attributes that hasn't been added in the back office (bonita workflow). At the end when you have filled out the form on your mobile device and synced the form back to the form repository, a sync client will process the synced forms from the form repository. 
+The example contains a simple case where attributes on a client can be added before it is pushed to the mobile device. On the mobile device you are able to change the attributes that hasn't been added in the back office (bonita workflow). At the end when you have filled out the form on your mobile device check the field "Form Completed" in the form itself. Once synced back to the form repository, a Bonita REST client will process the synced forms with "Form Completed = true" from the form repository and close the case. 
 
+## Requirements
+* iOS 8
+* iPad 
+* iPhone should run as well
+* DigitalForms App (downloadable from your mobile device and not from the browser on your desktop)
+* License - Apache V2. (please make modification on the code and try it out)
+* Bonita Engine V 6.x and with 7.x it will probable run as well.
+* The [Bonita Rest Client](https://github.com/OpenSoftwareSolutions/bonita-restclient) is a separated project.
+
+## Setup
 ...and here a general guide for you and the steps that you need to take to set it all up. More details follow below with illustration and examples.
 
 1. Use the DigitalForms-1.0.bos file for the workflow definition. 
 
-2. Define your own repository (a ftp account). The repository will also be used as storage for the form instances that are synced back after usage on your mobile device (iOS is just supported in this example).
+2. Define your own repository (a ftp account). The repository will also be used as storage for the form instances that are synced back after usage on your mobile device.
 
 3. In the root of your repository place this zip file (contains definition file, translation files etc.)
 
@@ -29,10 +40,10 @@ The example contains a simple case where attributes on a client can be added bef
 
 any questions on the tutorial - just contact me (Magnus) on my email: mkarlsson@open-software-solutions.ch
 
-## Illustration of the Integration Landscape
+### Illustration of the Integration Landscape
 ![bonita-overview](images/bonita-overview.png)
 
-## The form editor
+## The Form Editor
 The form editor for DigitalForms allows you to create your own forms that are executed inside the DigitalForms app on your mobile device. You can design almost any kind of forms and checklists, that run native and offline on yur devices afterwards.
 The form editor generates three artifacts, a Definition file, an Instance file and a Multi language file that are used by the DigitalForms app.
 
@@ -40,26 +51,26 @@ The form editor is not public accessible (write us an email if you are intereste
  
 ![DigitalForms Form Editor](images/digitalforms-form-editor.png)
 
-### Definition file
+### Definition File
 The definition file describes behaviors and layout.
  
 ![Example Definition File](images/example-form-definition-file.png)
 
-### Instance file
+### Instance File
 The instance file just hold attributes that are transported between mobile devices and 3rd-party systems.
 Also added to the workflow instance of BonitaSoft in the example below.
 An instance file can be distributed like in our case from a backend or it can be created directly on a mobile device and send back to a backend.
 
 ![Example Instance of Form Definition](images/example-form-instance-file.png)
 
-### Multi language file
+### Multi Language File
 The multi language file (can be as many as you like) adds new languages and also manipulates the layout - text etc. can be rendered based on the language used in the form.
  
 ![Example Multi Language File of a Form Definition](images/example-form-translation-file.png)
 
-## The form app (DigitalForms)
+## The Form App (DigitalForms)
 
-### Download of the app & installation
+### Download of the App & Installation
 The iOS App it self can be downloaded from this location.
 
     itms-services://?action=download-manifest&url
@@ -81,10 +92,10 @@ Once you have setup your parameter in the config.digi you can email your self th
 
 ### Settings in the App
 
-#### App icon
+#### App Icon on your Mobile Device after Installation
 ![app icon](images/digitalforms-app-icon.png)
 
-#### Settings, available forms
+#### Settings, available Forms
 ![available forms](images/settings-available-forms.png)
 
 #### Language Settings
@@ -95,17 +106,17 @@ The id has to be in your config.digi so that you are able to access your form re
 
 ![app id](images/settings-app-id.png)
 
-#### Create new forms in the app
+#### Create new Forms in the App
 You will get form instances which you sync to your device and they will be partly filled out.
 But you can also create new forms without syncing to your repository.
 
 ![create new forms](images/create-new-form.png)
 
-## The form definition repository
+## The Form Definition Repository
 The form definition repository is in this example a ftp account that you need to setup.
 The credentials created in your repository must be entered in the DigitalForms Bonita Connector otherwise you wan't be able access the form definition and the form instance that is distributed by the Bonita engine.
 
-### Setup of the form definition repository
+### Setup of the Form Definition Repository
 ![Setup Repository](images/setup-form-repository.png)
 
 ### Root of the form definition repository
@@ -139,12 +150,12 @@ The DigitalForms connector can be added and modified (repository parameter and p
 
 ![Add Connector](images/add-connector-general-settings.png)
 
-#### Set the parameter for the repository
+#### Set the Parameter for the Repository
 These parameters musst be changed by your self.
 
 ![repository settings](images/digitalforms-repository-settings.png)
 
-#### Specify the parameter passed to the DigitalForms app on the mobile device
+#### Specify the Parameter passed to the DigitalForms App on the Mobile Device
 These parameters musst not be changed by your self, if you use the example inside DigitalForms-1.0.bos.
  
 ![form definition file](images/form-definition-file.png)
@@ -152,10 +163,10 @@ These parameters musst not be changed by your self, if you use the example insid
 ## Add Forms to the Workflow
 A form definition (actually the instance of the form definition) is added as a document to the workflow.
 
-### Set a name to the form definition
+### Set a name to the Form Definition
 ![step1](images/add-form-defintion-file-to-workflow-step1.png)
 
-### Add the form definition to the process
+### Add the Form Definition to the Process
 ![Add form to workflow](images/add-form-defintion-file-to-workflow-step2.png)
 
 ## Bonita Rest Client
